@@ -8,31 +8,28 @@ def statimer():
     for sec in range(0, 60):  
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
         sleep(0.1)
         milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
-        sleep(0.1)
-        milsec += 1
-        lbl1.config(f"{sec}:{milsec}")
+        lbl1.config(text="{}:{}" .format(sec, milsec))
 
 def stotimer():
     global etime, stime, flag
@@ -52,7 +49,7 @@ from time import *
 import itertools
 
 root = Tk()
-root.title("ETO Timer")
+root.title("ETU Timer")
 root.geometry("800x500")
 
 lbl1 = Label(master=root, text="0.000", foreground="dark green", font=("Century", 27))
@@ -68,4 +65,3 @@ btn3 = Button(master=root, text="Reset", command=restimer, background="navy", fo
 btn3.place(x=460, y=160)
 
 root.mainloop()
-
